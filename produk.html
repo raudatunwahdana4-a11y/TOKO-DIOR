@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIOR | Product Collection</title>
+    <link rel="stylesheet" href="produk.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <div class="announcement">THE WORLD OF DIOR · LUXURY COLLECTION</div>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="index.html" class="logo">DIOR</a>
+        <button class="bag-button" onclick="toggleCart()">
+            MY BAG (<span id="bag-count">0</span>)
+        </button>
+    </nav>
+</header>
+
+<section class="catalog-hero">
+    <div>
+        <p>THE HOUSE OF DIOR</p>
+        <h1>Discover<br>Our Universe.</h1>
+        <span>Explore the art of timeless elegance.</span>
+    </div>
+</section>
+
+<main class="catalog">
+    <div class="catalog-title">
+        <p>THE EXCLUSIVE SELECTION</p>
+        <h2>Our Collection</h2>
+        <span>Find your favorite pieces from the Dior universe.</span>
+    </div>
+
+    <div class="category-bar">
+        <button class="filter active" onclick="filterProducts('All',this)">ALL</button>
+        <button class="filter" onclick="filterProducts('Bags',this)">BAGS</button>
+        <button class="filter" onclick="filterProducts('Fashion',this)">FASHION</button>
+        <button class="filter" onclick="filterProducts('Shoes',this)">SHOES</button>
+        <button class="filter" onclick="filterProducts('Perfume',this)">PERFUME</button>
+        <button class="filter" onclick="filterProducts('Beauty',this)">BEAUTY</button>
+        <button class="filter" onclick="filterProducts('Skincare',this)">SKINCARE</button>
+        <button class="filter" onclick="filterProducts('Jewelry',this)">JEWELRY</button>
+        <button class="filter" onclick="filterProducts('Accessories',this)">ACCESSORIES</button>
+    </div>
+
+    <div class="search-row">
+        <input type="search" id="search"
+        placeholder="Search your favorite Dior product..."
+        oninput="searchProducts()">
+        <span id="result-count"></span>
+    </div>
+
+    <div class="product-grid" id="product-list"></div>
+</main>
+
+<footer>
+    <h2>DIOR</h2>
+    <p>THE HOUSE OF DIOR</p>
+    <a href="index.html">BACK TO HOMEPAGE</a>
+    <small>© 2026 · STUDENT WEBSITE PROJECT</small>
+</footer>
+
+<!-- CART SIDEBAR -->
+<div class="overlay" id="overlay" onclick="toggleCart()"></div>
+
+<aside class="cart-panel" id="cart-panel">
+    <div class="cart-header">
+        <h2>YOUR BAG</h2>
+        <button onclick="toggleCart()">×</button>
+    </div>
+
+    <div id="cart-items"></div>
+
+    <div class="cart-footer">
+        <div class="total-row">
+            <span>SUBTOTAL</span>
+            <strong id="cart-total">Rp 0</strong>
+        </div>
+        <button class="checkout-btn" onclick="checkout()">
+            CONTINUE TO CHECKOUT
+        </button>
+        <p>Checkout ini merupakan simulasi toko online.</p>
+    </div>
+</aside>
+
+<!-- DETAIL PRODUK -->
+<div class="detail-overlay" id="detail-overlay">
+    <div class="detail-box">
+        <button class="close-detail" onclick="closeDetail()">×</button>
+        <img id="detail-image" src="" alt="Product">
+        <div class="detail-info">
+            <p id="detail-category"></p>
+            <h2 id="detail-name"></h2>
+            <h3 id="detail-price"></h3>
+            <p id="detail-description">
+                Discover timeless elegance with this
+                exclusive collection selection.
+            </p>
+            <button id="detail-add" class="add-button">
+                ADD TO BAG
+            </button>
+        </div>
+    </div>
+</div>
+
+<script src="produk.js"></script>
+</body>
+</html>

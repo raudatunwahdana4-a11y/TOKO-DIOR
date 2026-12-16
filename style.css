@@ -1,0 +1,354 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #202020;
+    background: #fff;
+}
+
+.announcement {
+    background: #111;
+    color: #fff;
+    text-align: center;
+    padding: 11px;
+    font-size: 9px;
+    letter-spacing: 4px;
+}
+
+.navbar {
+    height: 90px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #fff;
+}
+
+.logo {
+    text-decoration: none;
+    color: #111;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 49px;
+    letter-spacing: 12px;
+    font-weight: 600;
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #222;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: #b3955e;
+}
+
+.hero {
+    height: 680px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-left: 12%;
+    color: white;
+    background:
+    url('https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=1800')
+    center 35% / cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(0,0,0,.70),
+        rgba(0,0,0,.12)
+    );
+}
+
+.hero-content {
+    position: relative;
+    max-width: 550px;
+}
+
+.eyebrow {
+    color: #b69a65;
+    font-size: 10px;
+    letter-spacing: 5px;
+}
+
+.hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 100px;
+    font-weight: 400;
+    line-height: .95;
+    margin: 25px 0;
+}
+
+.hero-description {
+    font-size: 12px;
+    line-height: 2;
+    max-width: 380px;
+    color: #eee;
+}
+
+.gold-button {
+    display: inline-block;
+    padding: 16px 30px;
+    background: #b49a68;
+    color: white;
+    text-decoration: none;
+    margin-top: 30px;
+    font-size: 10px;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.gold-button:hover {
+    background: white;
+    color: #111;
+}
+
+.hero-caption {
+    position: absolute;
+    bottom: 25px;
+    left: 8%;
+    right: 8%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.welcome {
+    text-align: center;
+    padding: 115px 20px;
+}
+
+.welcome h2,
+.home-bottom h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 65px;
+    font-weight: 400;
+    margin: 15px 0;
+}
+
+.gold-line {
+    width: 55px;
+    height: 1px;
+    background: #b49a68;
+    margin: 25px auto;
+}
+
+.welcome-text {
+    max-width: 550px;
+    margin: auto;
+    color: #777;
+    font-size: 12px;
+    line-height: 2.2;
+}
+
+.editorial {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #f3f0e9;
+    min-height: 580px;
+}
+
+.editorial-image {
+    background:
+    url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1000')
+    center / cover;
+}
+
+.editorial-text {
+    padding: 100px 12%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.editorial-text h2,
+.feature h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 70px;
+    font-weight: 400;
+    line-height: 1;
+    margin: 25px 0;
+}
+
+.editorial-text > p:not(.eyebrow) {
+    font-size: 12px;
+    line-height: 2.2;
+    color: #777;
+    max-width: 370px;
+}
+
+.text-link {
+    text-decoration: none;
+    color: #222;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-top: 35px;
+    border-bottom: 1px solid #b49a68;
+    padding-bottom: 9px;
+}
+
+.feature {
+    height: 550px;
+    background:
+    linear-gradient(rgba(0,0,0,.35),rgba(0,0,0,.35)),
+    url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1800')
+    center / cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.feature h2 {
+    font-size: 75px;
+}
+
+.feature-content > p:not(.eyebrow) {
+    font-size: 12px;
+}
+
+.home-bottom {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.dark-button {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 16px 30px;
+    background: #111;
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.dark-button:hover {
+    background: #b49a68;
+}
+
+.footer {
+    text-align: center;
+    padding: 65px 20px;
+    background: #111;
+    color: white;
+}
+
+.footer h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 52px;
+    letter-spacing: 12px;
+}
+
+.footer > p {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #aaa;
+    margin-top: 12px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin: 35px 0;
+}
+
+.footer-links a {
+    color: white;
+    font-size: 10px;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.footer .copyright {
+    border-top: 1px solid #444;
+    padding-top: 25px;
+    font-size: 9px;
+}
+
+@media(max-width:700px) {
+    .navbar {
+        height: 75px;
+        padding: 0 4%;
+    }
+
+    .logo {
+        font-size: 31px;
+        letter-spacing: 5px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 8px;
+    }
+
+    .hero {
+        height: 550px;
+        padding: 0 7%;
+    }
+
+    .hero h1 {
+        font-size: 70px;
+    }
+
+    .editorial {
+        grid-template-columns: 1fr;
+    }
+
+    .editorial-image {
+        height: 380px;
+    }
+
+    .editorial-text {
+        padding: 65px 8%;
+    }
+
+    .editorial-text h2 {
+        font-size: 55px;
+    }
+
+    .welcome h2,
+    .home-bottom h2 {
+        font-size: 48px;
+    }
+
+    .feature h2 {
+        font-size: 58px;
+    }
+
+    .hero-caption {
+        font-size: 7px;
+    }
+
+    .footer-links {
+        gap: 18px;
+    }
+}
